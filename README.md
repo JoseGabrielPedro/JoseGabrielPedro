@@ -1,6 +1,5 @@
 ### 𝙊𝙡𝙖́ 𝙚𝙪 𝙨𝙤𝙪 𝙤 𝙜𝙖𝙗𝙧𝙞𝙚𝙡 𝙥𝙚𝙙𝙧𝙤 
 
-- 🌱 I’m currently learning: HTML + CSS
 - 🤔 I’m looking for help with: Programming
 - 👯 I’m looking to collaborate With Someone
   
